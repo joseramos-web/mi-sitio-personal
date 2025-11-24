@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Incidente - Presentación Corporativa</title>
+    
+    <style>
+        /* Variables para mantener la consistencia de color */
+        :root {
+            --primary-color: #007bff; /* Azul corporativo */
+            --secondary-color: #6c757d; /* Gris para texto secundario */
+            --background-color: #f8f9fa; /* Fondo muy claro */
+            --card-background: #ffffff; /* Fondo de tarjeta blanco */
+            --text-color: #343a40; /* Negro oscuro para el cuerpo */
+            --highlight-color: #28a745; /* Verde para destacar la fuerza de trabajo */
+            --border-color: #dee2e6;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif; /* Fuente legible y profesional */
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content h1 {
+            margin: 0 0 5px 0;
+            font-size: 2.2em;
+        }
+
+        .header-content p {
+            margin: 0;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        /* Contenido Principal y Tarjeta de Datos */
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .data-card {
+            background-color: var(--card-background);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+            border-top: 5px solid var(--primary-color); /* Línea de acento */
+        }
+
+        .card-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        /* Grid para organizar los datos */
+        .data-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* Dos columnas para los elementos */
+            gap: 25px;
+            margin-bottom: 20px;
+        }
+
+        .data-item {
+            padding: 15px;
+            background-color: #f1f4f8; /* Fondo sutil para cada elemento */
+            border-left: 4px solid var(--primary-color);
+            border-radius: 5px;
+        }
+
+        .data-item.full-width {
+            grid-column: 1 / -1; /* Ocupa el ancho completo para la descripción larga */
+        }
+
+        .label {
+            display: block;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+
+        .value {
+            font-size: 1.1em;
+            font-weight: 500;
+            color: var(--text-color);
+            display: block;
+        }
+
+        .highlight {
+            color: var(--highlight-color); /* Destacar la persona responsable */
+            font-weight: bold;
+        }
+
+        .service-desc {
+            font-style: italic;
+            font-size: 1em;
+        }
+
+        .ticket-info {
+            text-align: right;
+            font-size: 0.9em;
+            color: var(--secondary-color);
+            padding-top: 15px;
+            border-top: 1px dashed var(--border-color);
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid var(--border-color);
+            color: var(--secondary-color);
+            font-size: 0.85em;
+        }
+    </style>
+    </head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Reporte Detallado de Servicio</h1>
+            <p>Información clave del incidente reciente</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="data-card">
+            <h2 class="card-title">Incidente #10528778</h2>
+            
+            <div class="data-grid">
+                <div class="data-item">
+                    <span class="label">Fuerza de Trabajo:</span>
+                    <span class="value highlight">CHAVEZ CASTANEDA JAYR</span>
+                </div>
+                
+                <div class="data-item">
+                    <span class="label">Municipio:</span>
+                    <span class="value">IRAPUATO</span>
+                </div>
+                
+                <div class="data-item">
+                    <span class="label">Tipo:</span>
+                    <span class="value">INCIDENTE</span>
+                </div>
+
+                <div class="data-item full-width">
+                    <span class="label">Servicio Afectado:</span>
+                    <span class="value service-desc">D.1.1.2-16 FALLAS AJUSTES O RECONFIGURACIÓN DE SERVIDORES EN MUNICIPIOS</span>
+                </div>
+                
+                <div class="data-item">
+                    <span class="label">Fecha de Creación:</span>
+                    <span class="value">2025-11-24 12:46:55 p.m. CST</span>
+                </div>
+            </div>
+            
+            <p class="ticket-info">Este reporte corresponde al Ticket de Servicio **10528778**.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 | Presentación Corporativa</p>
+    </footer>
+</body>
+</html>
